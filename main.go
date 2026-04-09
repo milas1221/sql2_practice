@@ -1,7 +1,9 @@
 package main
 
-import "fmt"
+import (
+	simpleconnection "practice/feature_postgres/simple_connection"
+)
 
 func main(){
-	fmt.Println("Golang")
+	simpleconnection.CheckConnection()
 }
